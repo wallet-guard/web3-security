@@ -38,6 +38,7 @@ contribute via a Pull Request with any suggestions and include the following:
 - [Alchemy](https://www.alchemy.com/)
 - [Forta](https://forta.org/)
 - [GoPlus](https://gopluslabs.io/)
+- [IMBA Wallet KYT & Agent API](https://api-docs.imbawallet.com/agent)
 - [Tenderly](https://tenderly.co/)
 
 ## Approval Checkers

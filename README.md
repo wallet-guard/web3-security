@@ -42,6 +42,7 @@ contribute via a Pull Request with any suggestions and include the following:
 
 ## Approval Checkers
 
+- [approval-watch](https://github.com/zxxsnfjenxd-glitch/approval-watch)
 - [Revoke.cash](https://revoke.cash)
 - [Wallet Guard](https://dashboard.walletguard.app)
 

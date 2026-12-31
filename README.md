@@ -107,6 +107,7 @@ contribute via a Pull Request with any suggestions and include the following:
 - [JoinFire](https://www.joinfire.xyz/)
 - [Harpie](https://harpie.io)
 - [Interlock](https://www.interlock.network/)
+- [LanovaCrypto](https://lanovacrypto.com/check/) - Free crypto safety API & MCP (8 read-only tools, no key): 400-coin scans graded PASS / VETOED / NO VERDICT YET with named reasons ([developer docs](https://lanovacrypto.com/developers/))
 - [Pocket Universe](https://www.pocketuniverse.app/)
 - [Revoke.cash (extension)](https://revoke.cash/extension)
 - [RugPullFinder](https://www.rugpullfinder.io/)
